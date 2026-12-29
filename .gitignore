@@ -1,0 +1,14 @@
+# Virtual environment
+Model/venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
